@@ -1,4 +1,4 @@
-[![Eternus Replay: your Deadlock rank, live on your stream](https://eternusreplay.gg/og-image.jpg)](https://eternusreplay.gg)
+[![Eternus Replay: your Deadlock rank, live on your stream](eternus-replay.jpg)](https://eternusreplay.gg)
 
 ## Eternus Replay
 
