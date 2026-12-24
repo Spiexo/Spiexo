@@ -1,16 +1,14 @@
-## Hi there 👋
+[![Eternus Replay: your Deadlock rank, live on your stream](https://eternusreplay.gg/og-image.jpg)](https://eternusreplay.gg)
 
-<!--
-**Spiexo/Spiexo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Eternus Replay
 
-Here are some ideas to get you started:
+Free tools for Deadlock players and streamers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Rank overlay for OBS**: your current rank and the wins and losses of your stream. [Set up your overlay](https://eternusreplay.gg/overlay)
+- **Coming later**: hero, item and player stats
+
+[Website](https://eternusreplay.gg) · [YouTube](https://www.youtube.com/@EternusReplay)
+
+Built with TypeScript, Hono and Cloudflare Workers. The code is private.
+
+Unofficial fan project. Not affiliated with or endorsed by Valve.
